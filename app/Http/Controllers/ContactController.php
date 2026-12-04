@@ -28,15 +28,19 @@ class ContactController extends Controller
     public function send(ContactRequest $request)
     {
         $dados = $request->validated();
-        $destinatario = env('MAIL_CONTACT_TO', 'contacto@casacortina.pt');
+        $destinatario = config('mail.contact_to', 'contacto@casacortina.pt');
 
         try {
             Mail::to($destinatario)->send(new ContactMessageMail($dados));
-        } catch (\Throwable $e) {
-            Log::warning('Envio de email de contacto registado em log: ' . $e->getMessage(), $dados);
-        }
 
-        return redirect()->route('contact.index')
-            ->with('success', 'A sua mensagem foi enviada com sucesso! Entraremos em contacto brevemente.');
+            return redirect()->route('contact.index')
+                ->with('success', 'A sua mensagem foi enviada com sucesso! Entraremos em contacto brevemente.');
+        } catch (\Throwable $e) {
+            Log::error('Erro ao enviar email de contacto: ' . $e->getMessage(), $dados);
+
+            return redirect()->route('contact.index')
+                ->withInput()
+                ->with('error', 'Ocorreu um erro ao enviar a sua mensagem. Por favor, verifique a configuração de email ou tente novamente mais tarde.');
+        }
     }
 }

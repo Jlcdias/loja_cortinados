@@ -11,6 +11,10 @@
     <p><strong>Assunto:</strong> {{ $dados['subject'] }}</p>
     <hr>
     <p><strong>Mensagem:</strong></p>
-    <p>{{ nl2br(e($dados['message'])) }}</p>
+    <p>{!! nl2br(e($dados['message'])) !!}</p>
+    <hr>
+    <p style="color: #666; font-size: 12px;">
+        Recebido em: {{ now()->format('d/m/Y H:i') }}
+    </p>
 </body>
 </html>
