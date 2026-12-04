@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9f6f0"/>
+      <stop offset="100%" stop-color="#ebe3d5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  
+      <rect x="145" y="115" width="180" height="180" rx="26" fill="#c9b496" transform="rotate(-7 235 205)"/>
+      <rect x="163" y="133" width="144" height="144" rx="18" fill="none" stroke="#c5a059" stroke-width="3" stroke-dasharray="8 6" transform="rotate(-7 235 205)"/>
+      <rect x="275" y="140" width="180" height="180" rx="26" fill="#c5a059" transform="rotate(8 365 230)"/>
+      <rect x="293" y="158" width="144" height="144" rx="18" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6" transform="rotate(8 365 230)"/>
+    
+  <rect x="0" y="382" width="600" height="68" fill="#2c2623" opacity="0.88"/>
+  <text x="300" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Abraçadeiras Magnéticas</text>
+  <text x="300" y="434" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6d6bc" text-anchor="middle">45 cm • Cordão Artesanal</text>
+</svg>

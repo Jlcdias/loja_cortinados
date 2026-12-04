@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf6ee"/>
+      <stop offset="100%" stop-color="#ece2cf"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  
+      <rect x="75" y="195" width="450" height="18" rx="9" fill="#c5a059"/>
+      <rect x="75" y="195" width="450" height="6" rx="3" fill="#f5e6c4" opacity="0.5"/>
+      <circle cx="70" cy="204" r="22" fill="#8f6e2d"/>
+      <circle cx="530" cy="204" r="22" fill="#8f6e2d"/>
+      <rect x="150" y="213" width="14" height="50" rx="4" fill="#8f6e2d"/>
+      <rect x="436" y="213" width="14" height="50" rx="4" fill="#8f6e2d"/>
+      <circle cx="220" cy="204" r="16" fill="none" stroke="#8f6e2d" stroke-width="5"/>
+      <circle cx="265" cy="204" r="16" fill="none" stroke="#8f6e2d" stroke-width="5"/>
+      <circle cx="335" cy="204" r="16" fill="none" stroke="#8f6e2d" stroke-width="5"/>
+      <circle cx="380" cy="204" r="16" fill="none" stroke="#8f6e2d" stroke-width="5"/>
+    
+  <rect x="0" y="382" width="600" height="68" fill="#2c2623" opacity="0.88"/>
+  <text x="300" y="412" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff" text-anchor="middle">Varão Extensível Latão</text>
+  <text x="300" y="434" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#e6d6bc" text-anchor="middle">160 a 300 cm • Ø 28 mm</text>
+</svg>
